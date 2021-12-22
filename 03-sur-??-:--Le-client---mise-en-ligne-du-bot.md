@@ -219,7 +219,3 @@ Félicitations :) Votre bot est désormat en ligne. Dans ce chapitre nous avons 
 Ce chapitre présente plusieurs notions complexes et nous aurons l'occasion de revenir dessus dans le future alors pas de panique si vous n'avez pas tout compris.
 
 Dans le prochain chapitre nous allons créer notre première commande et évoquer les principales options de commandes
-
-Si vous avez des questions n'hésitez pas à me contacter sur le [serveur support](https://discord.gg/euCF8bp4cN) ou via des issues sur le repo.
-
-Passez un bon moment en codant avec Sheweny !
